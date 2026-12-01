@@ -3,8 +3,8 @@
 ## CIAP Activity – Digital Forensics
 
 ### Team
-- Sunali
 - Priya Gaglani
+- Sunali
 
 ## Objective
 This Python/Streamlit tool analyzes simulated forensic CSV logs, reconstructs events chronologically, and detects suspicious patterns using transparent rule-based techniques.
@@ -29,10 +29,3 @@ streamlit run app.py
 Then upload either:
 - dataset/normal_logs.csv
 - dataset/attack_logs.csv
-
-## CIAP rubric mapping
-Relevance: digital evidence and incident timeline reconstruction.
-Tool/Method: Python, Pandas, Streamlit, rule-based forensic detection.
-Implementation: working dashboard and downloadable report.
-Validation: normal and attack datasets with expected detection outcomes.
-Presentation: divide explanation between both team members.
